@@ -1,6 +1,10 @@
-# Route sampling and elevation diagnostics
+# Route Analysis and Elevation Diagnostics
 
 The Karachi cycling route stayed fixed, yet my estimate of the climb changed from 130 m to 20 m. What changed was the distance between observations.
+
+![Sampling intervals of 100 m and 1,000 m on the same Karachi profile, with full-route estimated ascent of 130 m and 20 m](cover.png)
+
+The dots show sampling positions over one kilometre. The bars summarize estimated ascent over the full route.
 
 ## Comparing the same profile
 
